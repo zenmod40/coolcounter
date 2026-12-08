@@ -54,8 +54,8 @@ configuration refait cette passe, utile après une modification directe en base.
 
 PrestaShop 9.0 et suivantes, PHP 8.1 et suivantes. Aucune dépendance Composer.
 
-Testé sur PrestaShop 9.2.0 (PHP 8.3), thème Hummingbird et un thème enfant de Hummingbird, avec des produits
-à déclinaisons.
+Testé sur PrestaShop 9.2.0 (PHP 8.3), thèmes Classic, Hummingbird et un thème enfant de Hummingbird, avec des
+produits à déclinaisons.
 
 Le masquage du bouton vise la structure du bloc d'achat de Classic et de Hummingbird (`.product-quantity`,
 `#quantity_wanted`, `[data-button-action="add-to-cart"]`). Un thème qui s'en éloigne garde son bouton grisé :
