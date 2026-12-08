@@ -1,0 +1,64 @@
+name: "Signaler un bug"
+description: "Un comportement inattendu, une erreur ou un plantage"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de prendre le temps de signaler un bug.
+        (Besoin d'aide à l'installation/config ou d'une adaptation ? Voir le lien « Aide » — c'est une prestation, pas un bug.)
+  - type: input
+    id: ps_version
+    attributes:
+      label: "Version de PrestaShop"
+      placeholder: "ex. 9.2.0"
+    validations:
+      required: true
+  - type: input
+    id: php_version
+    attributes:
+      label: "Version de PHP"
+      placeholder: "ex. 8.3"
+    validations:
+      required: true
+  - type: input
+    id: module_version
+    attributes:
+      label: "Version de CoolCounter"
+      placeholder: "ex. 1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Étapes pour reproduire"
+      description: "Que faut-il faire pour voir le bug ?"
+      placeholder: |
+        1. Décocher « Disponible à la vente » sur la fiche …
+        2. Ouvrir la fiche en boutique …
+        3. Constater que …
+    validations:
+      required: true
+  - type: textarea
+    id: form
+    attributes:
+      label: "Thème et modules concernés"
+      description: "Le thème de la boutique et, si le problème touche la fiche produit, les modules qui y affichent quelque chose."
+      placeholder: "Thème Hummingbird, fiche produit avec déclinaisons"
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Comportement attendu"
+      description: "Ce qui aurait dû se passer."
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Message d'erreur / logs"
+      description: "Erreur PHP (var/logs/), console JS, capture d'écran… si vous en avez."
+      render: shell
+    validations:
+      required: false
